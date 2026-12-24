@@ -1,0 +1,6 @@
+C:\Users\MI\Documents\SharpDevelop Projects\Firth-dz\Firth-dz\bin\Debug\Firth-dz.exe.config
+C:\Users\MI\Documents\SharpDevelop Projects\Firth-dz\Firth-dz\bin\Debug\Firth-dz.exe
+C:\Users\MI\Documents\SharpDevelop Projects\Firth-dz\Firth-dz\bin\Debug\Firth-dz.pdb
+C:\Users\MI\Documents\SharpDevelop Projects\Firth-dz\Firth-dz\obj\Debug\Firth-dz.csprojResolveAssemblyReference.cache
+C:\Users\MI\Documents\SharpDevelop Projects\Firth-dz\Firth-dz\obj\Debug\Firth-dz.exe
+C:\Users\MI\Documents\SharpDevelop Projects\Firth-dz\Firth-dz\obj\Debug\Firth-dz.pdb
